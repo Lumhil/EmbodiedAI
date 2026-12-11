@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "microduck_roulade/blrqbcit_750",
+  "task_id": "Mjlab-Roulade-Flat-MicroDuck",
+  "experiment_name": "microduck_roulade",
+  "iteration": 750,
+  "checkpoint_file": "model_750.pt",
+  "checkpoint_sha256": "2a3c7eba0ca634267bbd2902644b767bfd24f7fef5929c7a1b8e8e383b7edda1",
+  "source": {
+    "wandb_run": "pollen-robotics/mjlab_microduck/blrqbcit",
+    "run_name": "2026-08-18_12-54-40_microduck_roulade",
+    "created": "2026-08-18T12:55:53Z"
+  },
+  "code": {
+    "repo": "pollen-robotics/microduck_rl",
+    "commit": null,
+    "on_remote": null,
+    "uncommitted_diff": null
+  },
+  "command": [
+    "uv",
+    "run",
+    "train",
+    "Mjlab-Roulade-Flat-MicroDuck",
+    "--env.scene.num-envs",
+    "4096",
+    "--agent.max_iterations",
+    "10000"
+  ],
+  "loaded_from": null,
+  "teachers": {},
+  "onnx": [
+    {
+      "repo": "pollen-robotics/microduck-policies",
+      "file": "roulade.onnx",
+      "revision": "665ae4eb20bfe13bca1ef4ea6d4bb6b4a096e448",
+      "sha256": "3d60da08fc13f29c1b57f41977aa898132c0d60042100149d8e775affcbca32b",
+      "verified": "actor weights bit-exact"
+    }
+  ]
+}

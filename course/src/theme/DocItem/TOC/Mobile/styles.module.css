@@ -1,0 +1,109 @@
+.mobileDirectory {
+  margin: 1rem 0;
+}
+
+.directorySection {
+  margin-block: 0.75rem;
+  background: var(--site-canvas);
+  border: 1px solid var(--site-border);
+  border-radius: 8px;
+}
+
+.interactiveModeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  background: var(--site-blue);
+  color: var(--site-panel);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.interactiveModeLink:hover {
+  color: var(--site-panel);
+}
+
+.directorySummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  color: var(--site-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.directorySummary::-webkit-details-marker {display: none;}
+.directorySummary:hover {color: var(--site-blue);}
+.directorySummary:focus-visible {outline: 3px solid var(--site-blue); outline-offset: 3px;}
+
+.directorySummary::after {
+  content: '';
+  flex-shrink: 0;
+  background: var(--ifm-menu-link-sublist-icon) 50% 50% / 2rem 2rem no-repeat;
+  filter: var(--ifm-menu-link-sublist-icon-filter);
+  height: 1.25rem;
+  width: 1.25rem;
+  transform: rotate(180deg);
+}
+
+.directorySection[open] > .directorySummary::after {
+  transform: none;
+}
+
+.directoryContent {
+  border-top: 1px solid var(--site-border);
+  padding-block: 0.25rem;
+}
+
+.directoryContent > ul {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.directoryContent li {
+  margin: 0.25rem 0.8rem;
+}
+
+.directoryContent a {
+  display: block;
+}
+
+.directoryContent :global(.table-of-contents__link) {
+  min-height: 44px;
+  padding-block: 0.6rem;
+}
+
+.mobileDirectoryList {
+  list-style: none;
+}
+
+@media (min-width: 997px) {
+  .chapterDirectory {
+    display: none;
+  }
+}
+
+@media (min-width: 1280px) {
+  .mobileDirectory {
+    display: none;
+  }
+}
+
+@media print {
+  .mobileDirectory {
+    display: none;
+  }
+}

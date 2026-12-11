@@ -1,0 +1,34 @@
+node_modules/
+build/
+.docusaurus/
+.cache-loader/
+# Persistent lock file; the OS releases its lock when the build exits.
+.docusaurus-build-lock.sqlite*
+# Generated from the pinned npm package and canonical Quaddle model at build time.
+static/quaddle/
+static/simulation-assets/
+.DS_Store
+.env
+.env.local
+.env*.local
+npm-debug.log*
+__pycache__
+.venv/
+.vscode
+
+# Lab 6 brax/MJX scratch scripts (eval / render / plotting helpers)
+codes/practices/quadruped/cs123/exercises/lab_6_rl_pupper/scripts/
+
+# Keep personal agent files private; share the root contributor guide.
+**/CLAUDE.md
+**/AGENTS.md
+!/AGENTS.md
+.agents/
+.claude/
+.codex/
+.cursor/
+
+# Lab 4 gain_sweep_quick.py 生成的产物（CSV / PNG / GIF）
+codes/practices/quadruped/cs123/4.quadruped-mjcf/outputs/
+
+specs

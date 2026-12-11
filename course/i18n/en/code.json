@@ -1,0 +1,1433 @@
+{
+  "theme.DocItem.tocTitle": {
+    "message": "On this page"
+  },
+  "theme.DocItem.interactiveMode": {
+    "message": "Interactive mode"
+  },
+  "调好第一个控制器": {
+    "message": "Tune your first controller"
+  },
+  "PD 控制": {
+    "message": "PD control"
+  },
+  "调整增益，观察响应、超调与稳定性的变化。": {
+    "message": "Adjust the gains and see how response, overshoot, and stability change."
+  },
+  "看懂关节如何运动": {
+    "message": "See how joints move"
+  },
+  "正运动学": {
+    "message": "Forward kinematics"
+  },
+  "转动关节，观察足端位置与坐标系的关系。": {
+    "message": "Rotate the joints and explore how foot position relates to coordinate frames."
+  },
+  "让足端走到目标点": {
+    "message": "Move a foot to its target"
+  },
+  "逆运动学": {
+    "message": "Inverse kinematics"
+  },
+  "移动目标点，探索机器人腿的可达空间。": {
+    "message": "Move the target to explore the reachable workspace of a robot leg."
+  },
+  "ROBOT LEARNING / 具身智能": {
+    "message": "ROBOT LEARNING / EMBODIED AI"
+  },
+  "感知 → 决策 → 控制": {
+    "message": "Perception → Decision → Control"
+  },
+  "DATAWHALE · 开源具身智能教程": {
+    "message": "DATAWHALE · OPEN EMBODIED AI COURSE"
+  },
+  "让机器人，": {
+    "message": "Teach robots to"
+  },
+  "感知并行动。": {
+    "message": "sense and act."
+  },
+  "从理解一个算法，到迈出机器人的第一步。": {
+    "message": "From understanding an algorithm to a robot’s first step."
+  },
+  "动手连接感知、学习与控制，在仿真中走向真实。": {
+    "message": "Connect perception, learning, and control, from simulation to the real world."
+  },
+  "新手入门": {
+    "message": "Get started"
+  },
+  "探索实战": {
+    "message": "Explore projects"
+  },
+  "课程特色": {
+    "message": "Course features"
+  },
+  "中文教程": {
+    "message": "Tutorials in Chinese"
+  },
+  "可运行代码": {
+    "message": "Runnable code"
+  },
+  "社区共建": {
+    "message": "Built by the community"
+  },
+  "MicroDuck 双足机器人仿真": {
+    "message": "MicroDuck biped simulation"
+  },
+  "从这里开始一次机器人实验": {
+    "message": "Start a robotics experiment here"
+  },
+  "让 MicroDuck 学会行走": {
+    "message": "Teach MicroDuck to walk"
+  },
+  "MuJoCo 仿真 · 强化学习": {
+    "message": "MuJoCo simulation · Reinforcement learning"
+  },
+  "向下探索学习路线": {
+    "message": "Explore learning paths"
+  },
+  "从数字仿真，到物理世界": {
+    "message": "From simulation to the physical world"
+  },
+  "暂停背景动画": {
+    "message": "Pause background animation"
+  },
+  "播放背景动画": {
+    "message": "Play background animation"
+  },
+  "交互实验": {
+    "message": "Interactive experiments"
+  },
+  "动一下，原理就清楚了。": {
+    "message": "Try it. See how it works."
+  },
+  "无需安装环境，在浏览器里试试控制与运动学。": {
+    "message": "Explore control and kinematics in your browser, with no setup required."
+  },
+  "打开实验": {
+    "message": "Open experiment"
+  },
+  "与 DATAWHALE 一起学习": {
+    "message": "LEARN WITH DATAWHALE"
+  },
+  "每一次复现，都让开源更进一步。": {
+    "message": "Every reproduction moves open source forward."
+  },
+  "分享实验结果，修正一处笔误，或提出一个好问题。": {
+    "message": "Share a result, fix a typo, or ask a useful question."
+  },
+  "你的学习经验，也可以成为下一个人的起点。": {
+    "message": "Your learning experience can be someone else’s starting point."
+  },
+  "在 GitHub 参与共建": {
+    "message": "Contribute on GitHub"
+  },
+  "反馈问题": {
+    "message": "Report an issue"
+  },
+  "参与讨论": {
+    "message": "Join the discussion"
+  },
+  "动手学具身智能": {
+    "message": "Dive into Embodied AI"
+  },
+  "理论基础": {
+    "message": "Foundations"
+  },
+  "先理解，机器人如何思考。": {
+    "message": "Understand how robots think."
+  },
+  "从智能决策、运动控制与感知，建立具身智能的知识框架。": {
+    "message": "Build a foundation in embodied AI through decision making, motion control, and perception."
+  },
+  "查看学习路线": {
+    "message": "View learning paths"
+  },
+  "机器人学与 ROS2": {
+    "message": "Robotics and ROS2"
+  },
+  "强化学习": {
+    "message": "Reinforcement learning"
+  },
+  "视觉语言动作模型": {
+    "message": "Vision-language-action models"
+  },
+  "从零到一搭建四足机器人": {
+    "message": "Build a quadruped from scratch"
+  },
+  "LeRobot 中文课程": {
+    "message": "LeRobot course in Chinese"
+  },
+  "项目实战": {
+    "message": "Projects"
+  },
+  "动手实验，让算法跑起来。": {
+    "message": "Run an experiment. Bring algorithms to life."
+  },
+  "选择实践项目": {
+    "message": "Choose a project"
+  },
+  "MicroDuck 小黄鸭": {
+    "message": "MicroDuck"
+  },
+  "ACT 双臂操作": {
+    "message": "ACT bimanual manipulation"
+  },
+  "AMD 实践专区": {
+    "message": "AMD projects"
+  },
+  "学习与探索": {
+    "message": "Learn and explore"
+  },
+  "从理解原理，到动手探索。": {
+    "message": "From understanding to experimenting."
+  },
+  "MicroDuck 双足机器人": {
+    "message": "MicroDuck biped"
+  },
+  "双足行走 / 强化学习": {
+    "message": "Biped locomotion / Reinforcement learning"
+  },
+  "从 PPO 训练到动作回放，探索行走、起身与轮式动作。": {
+    "message": "Explore walking, standing up, and wheeled motion, from PPO training to action playback."
+  },
+  "MicroDuck 双足机器人在 MuJoCo 仿真中行走": {
+    "message": "MicroDuck biped walking in MuJoCo simulation"
+  },
+  "玩转 Pupper 四足机器人": {
+    "message": "Explore the Pupper quadruped"
+  },
+  "AMD 实践 / 四足控制": {
+    "message": "AMD projects / Quadruped control"
+  },
+  "在 AMD 平台上探索 Pupper 的强化学习运动策略与 VLA 实验。": {
+    "message": "Explore reinforcement learning for Pupper locomotion and VLA experiments on AMD hardware."
+  },
+  "Pupper 四足机器人前进步态仿真": {
+    "message": "Pupper quadruped walking forward in simulation"
+  },
+  "运动控制": {
+    "message": "Motion control"
+  },
+  "ACT 双臂操作训练": {
+    "message": "ACT bimanual training"
+  },
+  "双臂协作 / 模仿学习": {
+    "message": "Bimanual coordination / Imitation learning"
+  },
+  "使用 ALOHA 仿真数据训练策略，在评测中验证双臂操作能力。": {
+    "message": "Train policies with ALOHA simulation data and evaluate bimanual manipulation."
+  },
+  "ALOHA 双臂机器人操作任务仿真": {
+    "message": "ALOHA bimanual manipulation in simulation"
+  },
+  "MuJoCo 机械臂与 DDPG": {
+    "message": "MuJoCo robot arms and DDPG"
+  },
+  "探索机械臂的连续控制任务": {
+    "message": "Explore continuous control for robot arms"
+  },
+  "机械臂": {
+    "message": "Robot arms"
+  },
+  "SO-101 + LeRobot 真机实践": {
+    "message": "SO-101 + LeRobot on real hardware"
+  },
+  "硬件连通、基础测试与动作回放": {
+    "message": "Connect hardware, run basic tests, and replay actions"
+  },
+  "真机": {
+    "message": "Real robots"
+  },
+  "精选实战": {
+    "message": "Featured projects"
+  },
+  "让知识，真的动起来。": {
+    "message": "Put your knowledge in motion."
+  },
+  "查看全部项目": {
+    "message": "View all projects"
+  },
+  "大脑：智能决策": {
+    "message": "Decision making"
+  },
+  "强化学习决策": {
+    "message": "Reinforcement learning for decisions"
+  },
+  "从 MDP 到 PPO/SAC，建立序列决策直觉。": {
+    "message": "Build intuition for sequential decisions, from MDPs to PPO and SAC."
+  },
+  "视觉-语言-动作大模型(VLA)": {
+    "message": "Vision-language-action models (VLA)"
+  },
+  "RT、OpenVLA、ACT、Diffusion Policy 与 π 系列。": {
+    "message": "RT, OpenVLA, ACT, Diffusion Policy, and the π family."
+  },
+  "世界模型在具身场景下的落地路径。": {
+    "message": "Explore how world models can be applied to embodied tasks."
+  },
+  "小脑：运动控制": {
+    "message": "Motion control"
+  },
+  "强化学习控制": {
+    "message": "Reinforcement learning for control"
+  },
+  "把策略学习接到连续控制和机器人任务上。": {
+    "message": "Connect policy learning to continuous control and robotics tasks."
+  },
+  "控制": {
+    "message": "Control"
+  },
+  "策略训练": {
+    "message": "Policy training"
+  },
+  "控制器": {
+    "message": "Controllers"
+  },
+  "从 PID、LQR 到 MPC 与阻抗控制的连续教程。": {
+    "message": "A structured course from PID and LQR to MPC and impedance control."
+  },
+  "运动规划": {
+    "message": "Motion planning"
+  },
+  "从模型、坐标树到 MoveIt 2 规划闭环。": {
+    "message": "From models and frame trees to closed-loop planning with MoveIt 2."
+  },
+  "感知系统": {
+    "message": "Perception"
+  },
+  "视觉感知与 VLM": {
+    "message": "Visual perception and VLMs"
+  },
+  "Transformer、ViT、视觉编码器与多模态融合。": {
+    "message": "Transformers, ViT, vision encoders, and multimodal fusion."
+  },
+  "视觉": {
+    "message": "Vision"
+  },
+  "定位与触觉感知": {
+    "message": "Localization and tactile sensing"
+  },
+  "SLAM、足端接触、触觉传感和多传感器融合。": {
+    "message": "SLAM, foot contact, tactile sensing, and multisensor fusion."
+  },
+  "触觉": {
+    "message": "Touch"
+  },
+  "工程底座": {
+    "message": "Engineering foundations"
+  },
+  "仿真工具": {
+    "message": "Simulation tools"
+  },
+  "MuJoCo / Isaac Sim / Gymnasium / PyBullet 快速上手。": {
+    "message": "Get started with MuJoCo, Isaac Sim, Gymnasium, and PyBullet."
+  },
+  "仿真": {
+    "message": "Simulation"
+  },
+  "坐标变换、FK/IK、tf2、URDF 与 MoveIt 2。": {
+    "message": "Coordinate transforms, FK/IK, tf2, URDF, and MoveIt 2."
+  },
+  "CAN 与 MCU 通信": {
+    "message": "CAN and MCU communication"
+  },
+  "底层通信、执行器协议和上下位机链路。": {
+    "message": "Low-level communication, actuator protocols, and host–controller links."
+  },
+  "机械结构": {
+    "message": "Mechanical design"
+  },
+  "连杆、关节、电机、减速器和末端执行器。": {
+    "message": "Links, joints, motors, gearboxes, and end effectors."
+  },
+  "硬件": {
+    "message": "Hardware"
+  },
+  "本体": {
+    "message": "Robot body"
+  },
+  "数据工程与模仿学习": {
+    "message": "Data engineering and imitation learning"
+  },
+  "从遥操作数据到模仿学习和策略训练。": {
+    "message": "From teleoperation data to imitation learning and policy training."
+  },
+  "数据": {
+    "message": "Data"
+  },
+  "先用理论技能树定位缺口，再进入对应专题。": {
+    "message": "Use the knowledge map to find gaps, then explore a topic."
+  },
+  "查看理论技能树": {
+    "message": "Explore the foundations"
+  },
+  "沿着 8 章主线，从 PD 控制与运动学走到策略训练和感知。": {
+    "message": "Follow eight chapters, from PD control and kinematics to policy training and perception."
+  },
+  "8 章": {
+    "message": "8 chapters"
+  },
+  "LeRobot 中文课程讲义": {
+    "message": "LeRobot course notes in Chinese"
+  },
+  "中文讲义": {
+    "message": "Chinese notes"
+  },
+  "两轮足 Flamingo · 课程预告": {
+    "message": "Flamingo wheeled biped · Preview"
+  },
+  "了解 Isaac Lab 训练与跨仿真验证课程的规划。": {
+    "message": "Preview the course on Isaac Lab training and cross-simulator validation."
+  },
+  "预告": {
+    "message": "Preview"
+  },
+  "AMD 专区": {
+    "message": "AMD projects"
+  },
+  "AUP Learning Cloud 云算力": {
+    "message": "AUP Learning Cloud"
+  },
+  "浏览器直连 Ryzen AI APU，体验 ROCm、JupyterHub 与 Code Server。": {
+    "message": "Access Ryzen AI APUs in your browser with ROCm, JupyterHub, and Code Server."
+  },
+  "云算力": {
+    "message": "Cloud compute"
+  },
+  "Radeon GPU 上的 ACT BF16 训练、闭环评测与成功视频。": {
+    "message": "ACT BF16 training on Radeon GPUs, closed-loop evaluation, and successful rollouts."
+  },
+  "AMD 旗舰项目：强化学习运动策略与 VLA 具身智能。": {
+    "message": "An AMD flagship project: reinforcement learning for locomotion and VLA experiments."
+  },
+  "仿真实战": {
+    "message": "Simulation projects"
+  },
+  "四足系列": {
+    "message": "Quadruped series"
+  },
+  "从零到一搭建四足机器人与 Petoi Quaddle 四足步行仿真。": {
+    "message": "Build a quadruped robot from scratch and run the Petoi Quaddle walking simulation."
+  },
+  "Petoi Quaddle 四足步行仿真": {
+    "message": "Petoi Quaddle walking simulation"
+  },
+  "在网页里控制行走与停止，学习四舵机步态和残差 PPO 训练。": {
+    "message": "Control walking and stopping in your browser, and learn four-servo gaits and residual PPO training."
+  },
+  "MicroDuck RL 小黄鸭双足机器人": {
+    "message": "MicroDuck RL biped"
+  },
+  "mjlab + MuJoCo Warp GPU 并行 PPO 与稳定步态训练。": {
+    "message": "Parallel PPO training on GPUs and stable gaits with mjlab and MuJoCo Warp."
+  },
+  "从环境搭建到 InvertedPendulum、Reacher 与 Pusher 连续控制。": {
+    "message": "From environment setup to continuous control with InvertedPendulum, Reacher, and Pusher."
+  },
+  "用 ALOHA 仿真数据训练 ACT，并完成多回合评估。": {
+    "message": "Train ACT on ALOHA simulation data and evaluate it over multiple episodes."
+  },
+  "模仿学习": {
+    "message": "Imitation learning"
+  },
+  "真机实战": {
+    "message": "Real robot projects"
+  },
+  "SO-101 + LeRobot 真机教程": {
+    "message": "SO-101 + LeRobot hardware tutorial"
+  },
+  "从硬件连通、安全测试到真机动作回放。": {
+    "message": "From hardware connectivity and safety tests to action playback on a real robot."
+  },
+  "Sim2Real 指南": {
+    "message": "Sim2Real guide"
+  },
+  "从仿真策略走向真机部署的验证入口。": {
+    "message": "Validate a simulation policy before deploying it to a real robot."
+  },
+  "部署": {
+    "message": "Deployment"
+  },
+  "验证": {
+    "message": "Validation"
+  },
+  "按平台专区、仿真验证与真机部署选择项目。": {
+    "message": "Choose projects by platform, simulation experiments, or real robot deployment."
+  },
+  "查看项目实战": {
+    "message": "View projects"
+  },
+  "什么是具身智能": {
+    "message": "What is embodied AI"
+  },
+  "。": {
+    "message": ". "
+  },
+  "完成标准：": {
+    "message": " Success criteria: "
+  },
+  "通俗来讲，就是解决“我在哪里、要去哪里、应该怎么走”。例如，机器人从房间一端出发，绕过地上的障碍物，到达门口的指定区域；导航选择路线，运动能力负责把行进与转向指令执行出来。": {
+    "message": "In everyday terms, it answers: where am I, where should I go, and how do I get there? A robot might cross a room, avoid obstacles on the floor, and reach a designated area at the doorway. Navigation chooses the route; locomotion executes the movement and turning commands."
+  },
+  "导航涉及定位、建图、路径规划与避障。经典系统通常组合定位 / SLAM、全局规划（如 A*）与局部规划或控制（如 DWA、MPC）；已知地图与受控环境中已有成熟的工程方案。": {
+    "message": "Navigation involves localization, mapping, path planning, and obstacle avoidance. Classical systems often combine localization / SLAM, a global planner such as A*, and local planning or control such as DWA or MPC. Mature engineering solutions exist for known maps and controlled environments."
+  },
+  "导航常把移动能力作为执行基础：先决定目标或路径，再由运动控制把指令落到身体上。部分仿真基准简化了底层移动；真实部署还要处理定位误差、打滑、动态障碍和执行失败。比较结果时要同时看任务定义、传感器、成功条件与路径效率，不能把某个 PointNav 基准的高成功率推广到所有导航任务。": {
+    "message": "Navigation often relies on locomotion for execution: first choose a goal or path, then use motion control to carry it out. Some simulation benchmarks simplify low-level movement. Real deployment must also handle localization errors, slipping, dynamic obstacles, and execution failures. Compare task definitions, sensors, success conditions, and path efficiency together; a high success rate on one PointNav benchmark does not generalize to every navigation task."
+  },
+  "用夹爪、灵巧手或吸盘等末端执行器，建立并维持对物体的稳定约束。典型的抓取检测（grasp detection）以点云或 RGB-D 图像为输入，为平行夹爪预测抓取位姿：三维位置、三维朝向（6-DoF）与夹爪开度，再结合可达性和碰撞检查执行。": {
+    "message": "Use a gripper, dexterous hand, suction cup, or other end effector to establish and maintain stable constraints on an object. Typical grasp detection takes point clouds or RGB-D images and predicts a parallel gripper’s grasp pose: 3D position, 3D orientation (6-DoF), and gripper width. Execution also requires reachability and collision checks."
+  },
+  "操作的范围包括抓取、搬运、推、拨、翻转、手内操作（in-hand manipulation），也包括叠衣服、整理绳索、开门和抽屉、使用工具、双臂协作与长时序任务。抓取是其中一个子问题；推物体或踢足球属于不需要先抓住物体的非抓取式操作。": {
+    "message": "Manipulation includes grasping, transporting, pushing, nudging, flipping, and in-hand manipulation, as well as folding clothes, arranging ropes, opening doors and drawers, using tools, bimanual coordination, and long-horizon tasks. Grasping is one subproblem; pushing an object or kicking a ball is non-prehensile manipulation that does not require grasping it first."
+  },
+  "运动 / 行走": {
+    "message": "Locomotion / Walking"
+  },
+  "关注机器人自身的移动能力。足式机器人需要处理步态、平衡、台阶、斜坡和跌倒恢复；轮式机器人也属于这一范畴，需要应对转向约束、打滑和不平地形。全身协调控制还可以把移动与操作连接起来。": {
+    "message": "Locomotion concerns the robot’s own mobility. Legged robots must handle gaits, balance, steps, slopes, and fall recovery. Wheeled robots also belong here, dealing with steering constraints, slipping, and uneven terrain. Whole-body control can connect mobility with manipulation."
+  },
+  "让机器人从当前位置到达目标，涉及定位、建图、路径规划与避障。经典系统通常组合定位 / SLAM、全局规划（如 A*）与局部规划或控制（如 DWA、MPC）；已知地图与受控环境中已有成熟的工程方案。": {
+    "message": "Navigation moves a robot from its current location to a goal through localization, mapping, path planning, and obstacle avoidance. Classical systems often combine localization / SLAM, global planning such as A*, and local planning or control such as DWA or MPC. Mature engineering solutions exist for known maps and controlled environments."
+  },
+  "改变物体": {
+    "message": "Change objects"
+  },
+  "属于": {
+    "message": "is part of"
+  },
+  "把杯子拿稳是抓取；搬运、推移或倾倒杯子，都属于操作。": {
+    "message": "Holding a cup securely is grasping; carrying, pushing, or pouring from it are forms of manipulation."
+  },
+  "移动自身": {
+    "message": "Move the robot"
+  },
+  "调用": {
+    "message": "uses"
+  },
+  "导航决定去哪里、走哪条路；运动负责把这一步走出来。": {
+    "message": "Navigation chooses the destination and route; locomotion takes the next step."
+  },
+  "可以借助“手和臂操作、腿或轮带动身体”建立直觉。分类依据是任务：脚也能踢球或推物体，轮式平台也能搭载机械臂完成操作。": {
+    "message": "Thinking of hands and arms manipulating, and legs or wheels moving the body, can build intuition. The actual categories are task-based: a foot can kick or push an object, and a wheeled platform can carry an arm for manipulation."
+  },
+  "感知": {
+    "message": "Perception"
+  },
+  "看见足球、球门和守门员": {
+    "message": "See the ball, goal, and goalkeeper"
+  },
+  "决策": {
+    "message": "Decision"
+  },
+  "找到空当，选择射门方向": {
+    "message": "Find an opening and choose a shot"
+  },
+  "行动": {
+    "message": "Action"
+  },
+  "调整站位，驱动关节踢球": {
+    "message": "Reposition and drive the joints to kick"
+  },
+  "反馈": {
+    "message": "Feedback"
+  },
+  "跟踪足球，检查射门结果": {
+    "message": "Track the ball and check the result"
+  },
+  "守门员换了位置，机器人重新观察足球和防守区域。": {
+    "message": "The goalkeeper has moved. The robot observes the ball and defense again."
+  },
+  "摄像头捕捉场上信息，识别足球、球门和守门员的位置。": {
+    "message": "The camera captures the field and identifies the ball, goal, and goalkeeper."
+  },
+  "根据射门方向调整站位，控制身体平衡，再驱动腿部关节踢球。": {
+    "message": "Adjust the stance for the chosen shot, balance the body, and drive the leg joints to kick."
+  },
+  "球进入球门。新的视觉观测帮助机器人判断结果，并决定下一步行动。": {
+    "message": "The ball enters the goal. New visual observations help the robot evaluate the result and choose its next action."
+  },
+  "机器人足球 · 3D 闭环演示": {
+    "message": "Robot soccer · A 3D feedback loop"
+  },
+  "让机器人把球踢进球门": {
+    "message": "Teach a robot to score a goal"
+  },
+  "下一阶段": {
+    "message": "Next stage"
+  },
+  "暂停演示": {
+    "message": "Pause demo"
+  },
+  "重播射门": {
+    "message": "Replay shot"
+  },
+  "播放射门": {
+    "message": "Play shot"
+  },
+  "移动守门员": {
+    "message": "Move goalkeeper"
+  },
+  "播放速度": {
+    "message": "Playback speed"
+  },
+  "逐步查看具身智能闭环": {
+    "message": "Explore the embodied AI loop step by step"
+  },
+  "新的观测，再次进入感知": {
+    "message": "New observations return to perception"
+  },
+  "已按减少动态效果的偏好改为逐步查看。": {
+    "message": "Step-by-step mode follows your reduced-motion preference. "
+  },
+  "可播放或点击阶段逐步查看。": {
+    "message": "Play the demo or select a stage to explore it step by step. "
+  },
+  "移动守门员会重新开始演示，观察射门方向如何变化。动作已简化，用来理解闭环。": {
+    "message": "Moving the goalkeeper restarts the demo. Watch how the shooting direction changes. Motion is simplified to illustrate the feedback loop."
+  },
+  "射门机器人": {
+    "message": "Shooting robot"
+  },
+  "守门员": {
+    "message": "Goalkeeper"
+  },
+  "正在准备 3D 球场…": {
+    "message": "Preparing the 3D field…"
+  },
+  "当前浏览器未能显示 3D 场景，仍可使用下方阶段说明。": {
+    "message": "The browser could not display the 3D scene. You can still explore the stages below."
+  },
+  "拖动旋转 · 方向键调整视角": {
+    "message": "Drag to rotate · Arrow keys adjust the view"
+  },
+  "复位视角": {
+    "message": "Reset view"
+  },
+  "可旋转的三维机器人足球场。拖动或使用方向键旋转视角，Home 键复位。": {
+    "message": "Interactive 3D robot soccer field. Drag or use arrow keys to rotate the view. Press Home to reset."
+  },
+  "拿稳，再提起": {
+    "message": "Hold securely, then lift"
+  },
+  "机械臂用平行夹爪对准橙色方块，闭合夹爪，再将方块提离桌面。": {
+    "message": "An arm aligns its parallel gripper with an orange block, closes the fingers, and lifts the block off the table."
+  },
+  "看夹爪与物体之间的关系：从尚未接触，到稳定夹持。": {
+    "message": "Watch the gripper–object relationship change from no contact to a stable grasp."
+  },
+  "观察物体": {
+    "message": "Observe the object"
+  },
+  "确定方块的位置与朝向，选择两侧的夹持区域。": {
+    "message": "Find the block’s position and orientation, then choose contact regions on opposite sides."
+  },
+  "对准夹爪": {
+    "message": "Align the gripper"
+  },
+  "张开夹爪，移动到方块两侧，保持接近方向。": {
+    "message": "Open the gripper and approach the sides of the block while maintaining the approach direction."
+  },
+  "闭合夹持": {
+    "message": "Close and grasp"
+  },
+  "两侧指爪闭合，与物体接触并建立稳定夹持。": {
+    "message": "Close both fingers to make contact and establish a stable grasp."
+  },
+  "提起确认": {
+    "message": "Lift and confirm"
+  },
+  "保持夹持并向上提起；物体随夹爪移动，完成抓取。": {
+    "message": "Maintain the grasp and lift. The block moves with the gripper, completing the grasp."
+  },
+  "抓住把手，把抽屉拉开": {
+    "message": "Grasp the handle and open the drawer"
+  },
+  "机械臂夹住抽屉把手，持续保持接触，沿滑轨方向拉开抽屉。": {
+    "message": "The arm grasps the drawer handle, maintains contact, and pulls the drawer along its rails."
+  },
+  "抓住只是开始。操作还要持续改变抽屉的状态。": {
+    "message": "Grasping is only the start. Manipulation continues to change the drawer’s state."
+  },
+  "靠近把手": {
+    "message": "Approach the handle"
+  },
+  "观察把手与滑轨方向，将夹爪移动到把手附近。": {
+    "message": "Observe the handle and rail direction, then move the gripper toward the handle."
+  },
+  "建立接触": {
+    "message": "Establish contact"
+  },
+  "夹住把手，为后续拉动建立稳定接触。": {
+    "message": "Grasp the handle to establish stable contact for pulling."
+  },
+  "沿轨拉动": {
+    "message": "Pull along the rails"
+  },
+  "保持接触并沿滑轨移动；真实系统还需要根据视觉与力反馈修正动作。": {
+    "message": "Maintain contact while moving along the rails. A real system also corrects actions using visual and force feedback."
+  },
+  "检查状态": {
+    "message": "Check the result"
+  },
+  "抽屉到达目标开度，机械臂停止拉动并保持位置。": {
+    "message": "When the drawer reaches the target opening, stop pulling and hold position."
+  },
+  "保持平衡，迈上台阶": {
+    "message": "Stay balanced and climb the steps"
+  },
+  "四足机器人交替抬腿、落脚和支撑，逐步登上三级台阶。": {
+    "message": "A quadruped alternates leg lifts, foot placement, and support to climb three steps."
+  },
+  "看身体怎么移动：协调落脚位置、关节与重心。": {
+    "message": "Watch how the body moves by coordinating foot placement, joints, and center of mass."
+  },
+  "准备支撑": {
+    "message": "Prepare support"
+  },
+  "四足落地支撑身体，准备向前移动。": {
+    "message": "All four feet support the body as the robot prepares to move forward."
+  },
+  "交替迈步": {
+    "message": "Alternate steps"
+  },
+  "支撑腿承重，摆动腿向前迈出，为下一步落脚做准备。": {
+    "message": "The support legs bear weight while the swing legs move forward to their next footholds."
+  },
+  "抬腿越阶": {
+    "message": "Step up"
+  },
+  "提高摆腿轨迹，把脚落在台阶上，逐步抬高身体。": {
+    "message": "Raise the swing trajectory, place the feet on the steps, and gradually lift the body."
+  },
+  "站稳收步": {
+    "message": "Settle into stance"
+  },
+  "到达平台后收步，四足重新建立稳定支撑。": {
+    "message": "On reaching the platform, finish stepping and restore stable support on all four feet."
+  },
+  "绕开障碍，到达目标": {
+    "message": "Avoid obstacles and reach the goal"
+  },
+  "轮式机器人从起点出发，沿规划路径绕过两个障碍物，到达终点后停下。": {
+    "message": "A wheeled robot follows a planned route around two obstacles and stops at the goal."
+  },
+  "看目标与路线：决定去哪里、如何绕行、何时停止。": {
+    "message": "Watch the goal and route: where to go, how to avoid obstacles, and when to stop."
+  },
+  "定位与目标": {
+    "message": "Locate the robot and goal"
+  },
+  "确定当前位置、目标位置，以及场地中障碍物的位置。": {
+    "message": "Identify the current position, goal, and obstacle locations."
+  },
+  "规划绕行": {
+    "message": "Plan a route"
+  },
+  "规划绕开障碍的路线，同时为机器人身体留出通行空间。": {
+    "message": "Plan a route around the obstacles with enough clearance for the robot’s body."
+  },
+  "跟踪路径": {
+    "message": "Track the path"
+  },
+  "根据路径输出移动与转向指令，由底盘控制执行。": {
+    "message": "Convert the path into movement and turning commands for the base controller."
+  },
+  "到达停止": {
+    "message": "Arrive and stop"
+  },
+  "进入目标区域后停止移动，并确认到达。": {
+    "message": "Stop inside the goal area and confirm arrival."
+  },
+  "3D 技能示意": {
+    "message": "3D skill demonstration"
+  },
+  "暂停": {
+    "message": "Pause"
+  },
+  "重播": {
+    "message": "Replay"
+  },
+  "播放": {
+    "message": "Play"
+  },
+  "正在准备 3D 场景…": {
+    "message": "Preparing the 3D scene…"
+  },
+  "暂时无法显示 3D 场景": {
+    "message": "The 3D scene is currently unavailable"
+  },
+  "可以使用下方阶段按钮继续查看动作说明。": {
+    "message": "Use the stage buttons below to keep exploring the motion."
+  },
+  "演示进度": {
+    "message": " demo progress"
+  },
+  "可拖动进度条或点击阶段逐步查看。": {
+    "message": "Drag the progress slider or select a stage to explore step by step. "
+  },
+  "动作已简化，用于理解技能。": {
+    "message": "Motion is simplified to illustrate the skill."
+  },
+  "目标物体": {
+    "message": "Target object"
+  },
+  "平行夹爪": {
+    "message": "Parallel gripper"
+  },
+  "沿滑轨拉开": {
+    "message": "Pull along rails"
+  },
+  "落脚与支撑": {
+    "message": "Footholds and support"
+  },
+  "逐级抬高身体": {
+    "message": "Raise the body step by step"
+  },
+  "起点": {
+    "message": "Start"
+  },
+  "目标": {
+    "message": "Goal"
+  },
+  "守门员挡住近侧，选择远侧空当作为射门目标。": {
+    "message": "The goalkeeper covers the near side. Aim for the opening on the far side."
+  },
+  "守门员挡住远侧，选择近侧空当作为射门目标。": {
+    "message": "The goalkeeper covers the far side. Aim for the opening on the near side."
+  },
+  "{rate} 倍速": {
+    "message": "{rate}× speed"
+  },
+  "{title}播放速度": {
+    "message": "Playback speed: {title}"
+  },
+  "{title}动作阶段": {
+    "message": "Action stages: {title}"
+  },
+  "{progress}%，{stage}": {
+    "message": "{progress}%, {stage}"
+  },
+  "{scene}拖动或用方向键旋转，Home 键复位视角。": {
+    "message": "{scene} Drag or use arrow keys to rotate. Press Home to reset the view."
+  },
+  "人形机器人": {
+    "message": "Humanoid robots"
+  },
+  "固定基座机械臂": {
+    "message": "Fixed-base robot arms"
+  },
+  "轮式移动机器人": {
+    "message": "Wheeled mobile robots"
+  },
+  "四足机器人": {
+    "message": "Quadruped robots"
+  },
+  "移动操作平台": {
+    "message": "Mobile manipulation platforms"
+  },
+  "仿真载体": {
+    "message": "Simulated bodies"
+  },
+  "theme.DocItem.mobileDirectory.defaultLabel": {
+    "message": "Chapters"
+  },
+  "双足交替迈步，手臂与身体协调运动。": {
+    "message": "The legs alternate steps as the arms and body move together."
+  },
+  "基座保持固定，机械臂夹取并移动物体。": {
+    "message": "The base stays fixed while the arm grasps and moves an object."
+  },
+  "车轮驱动底盘，沿路径行进并转向。": {
+    "message": "Wheels drive the base along a path and through turns."
+  },
+  "四条腿交替支撑，协调落脚与身体平衡。": {
+    "message": "Four legs alternate support, coordinating footholds and body balance."
+  },
+  "底盘靠近工作台，机械臂伸出并取回物体。": {
+    "message": "The base approaches a workbench, then the arm reaches out and retrieves an object."
+  },
+  "在虚拟环境中设置机器人、传感器与动作。": {
+    "message": "Define robots, sensors, and actions in a virtual environment."
+  },
+  "{name}：{motion}": {
+    "message": "{name}: {motion}"
+  },
+  "停止{name}动画": {
+    "message": "Stop {name} animation"
+  },
+  "播放{name}动画": {
+    "message": "Play {name} animation"
+  },
+  "停止": {
+    "message": "Stop"
+  },
+  "动画暂时无法加载，已显示静态示意。": {
+    "message": "The animation could not load. A static illustration is shown instead."
+  },
+  "3D 结构与动作示意，不对应特定产品。": {
+    "message": "A 3D illustration of structure and motion, not a specific product."
+  },
+  "双足交替迈步，躯干与手臂协调完成行走。": {
+    "message": "Alternating footsteps coordinate with the torso and arms to produce bipedal walking."
+  },
+  "双臂在桌面上抓取并转移物体。遥操作演示，原片为 4× 速度。": {
+    "message": "Two arms pick up and transfer tabletop objects. Teleoperated demonstration; the original footage runs at 4× speed."
+  },
+  "车轮驱动底盘，在户外地面行进并通过起伏地形。": {
+    "message": "Wheels drive the base across outdoor surfaces and uneven terrain."
+  },
+  "跟随行走时，四条腿交替支撑并配合身体转向。": {
+    "message": "Four legs alternate support and coordinate turns while following a person."
+  },
+  "移动底座靠近橱柜，机械臂伸出并打开柜门。": {
+    "message": "The mobile base approaches a cabinet, then an arm reaches out and opens its door."
+  },
+  "虚拟双臂抓取并传递工具。来自 ALOHA 2 的 MuJoCo 遥操作仿真。": {
+    "message": "Virtual arms grasp and transfer a tool in the official ALOHA 2 MuJoCo teleoperation simulation."
+  },
+  "通用结构示意": {
+    "message": "Illustrative body model"
+  },
+  "来源：{name}": {
+    "message": "Source: {name}"
+  },
+  "动画暂时无法加载，已显示静态封面。": {
+    "message": "The animation could not load. A still preview is shown instead."
+  },
+  "载体演示类型": {
+    "message": "Embodiment demonstration type"
+  },
+  "官方演示": {
+    "message": "Official footage"
+  },
+  "3D 示意": {
+    "message": "3D illustration"
+  },
+  "观看真实机器人动作，仿真载体对应官方仿真片段。": {
+    "message": "Watch real robots in action, with official simulation footage for virtual embodiments."
+  },
+  "通过通用模型看清身体结构与动作方式。": {
+    "message": "Explore body structures and movement through illustrative models."
+  },
+  "官方演示为原片节选，保留原有速度与画面标注；完整演示见来源链接。": {
+    "message": "Official clips preserve the original playback speed and visual labels. Follow the source links for the full demonstrations."
+  },
+  "具身导论": {
+    "message": "Introduction"
+  },
+  "看清全局，认识具身智能。": {
+    "message": "See embodied AI as a whole."
+  },
+  "了解具身智能的概念、发展、任务与载体，查找论文、数据集与开源工具。": {
+    "message": "Learn the concepts, history, tasks, and platforms of embodied AI, and find papers, datasets, and open source tools."
+  },
+  "阅读具身导论": {
+    "message": "Read the introduction"
+  },
+  "任务与载体": {
+    "message": "Tasks and platforms"
+  },
+  "论文与数据集": {
+    "message": "Papers and datasets"
+  },
+  "感知与理解": {
+    "message": "Perception and understanding"
+  },
+  "相机 · 本体传感器": {
+    "message": "Cameras · Body sensors"
+  },
+  "观测 → 状态": {
+    "message": "Observations → State"
+  },
+  "世界和自己，现在是什么状态？": {
+    "message": "What is the state of the world and the robot?"
+  },
+  "相机图像、关节角度与身体姿态。": {
+    "message": "Camera images, joint angles, and body pose."
+  },
+  "识别足球、球门和守门员，估计它们相对机器人的位置。": {
+    "message": "Detect the ball, goal, and goalkeeper; estimate their positions relative to the robot."
+  },
+  "场景与身体的状态估计。": {
+    "message": "An estimate of the scene and the robot’s state."
+  },
+  "看见足球在前方，守门员挡住了球门右侧。": {
+    "message": "See the ball ahead and the goalkeeper covering the right side of the goal."
+  },
+  "学习与决策": {
+    "message": "Learning and decision making"
+  },
+  "策略 · 规划": {
+    "message": "Policy · Planning"
+  },
+  "状态 → 目标": {
+    "message": "State → Targets"
+  },
+  "为了完成任务，下一步做什么？": {
+    "message": "What should the robot do next to reach its goal?"
+  },
+  "场景状态、身体状态与进球目标。": {
+    "message": "The scene, the robot’s state, and the goal of scoring."
+  },
+  "比较可用的射门空当，选择靠近路线与射门方向。": {
+    "message": "Compare openings in the goal, then choose an approach and a shooting direction."
+  },
+  "目标站位、射门方向与期望运动。": {
+    "message": "A target position, shooting direction, and desired motion."
+  },
+  "选择球门左侧空当，规划站位与踢球动作。": {
+    "message": "Aim at the opening on the left and plan the stance and kick."
+  },
+  "运动与控制": {
+    "message": "Motion and control"
+  },
+  "控制器 · 执行器": {
+    "message": "Controllers · Actuators"
+  },
+  "目标 → 动作": {
+    "message": "Targets → Actions"
+  },
+  "怎样把动作准确、稳定地做出来？": {
+    "message": "How can the robot act accurately and stably?"
+  },
+  "期望运动与实时关节反馈。": {
+    "message": "Desired motion and real-time joint feedback."
+  },
+  "调整站位和重心，协调关节，跟踪目标动作。": {
+    "message": "Adjust stance and center of mass, coordinate joints, and track the desired motion."
+  },
+  "关节力矩与身体运动。": {
+    "message": "Joint torques and body motion."
+  },
+  "支撑腿保持平衡，摆动腿触球，把球踢向左侧。": {
+    "message": "Balance on the support leg and swing the other leg to kick the ball to the left."
+  },
+  "环境与结果": {
+    "message": "Environment and outcomes"
+  },
+  "足球 · 球门 · 守门员": {
+    "message": "Ball · Goal · Goalkeeper"
+  },
+  "动作 → 新观测": {
+    "message": "Actions → Observations"
+  },
+  "行动之后发生了什么？": {
+    "message": "What happened after the action?"
+  },
+  "机器人与足球、地面的物理交互。": {
+    "message": "Physical interaction between the robot, ball, and ground."
+  },
+  "足球运动，守门员与环境继续变化，传感器获得新的观测。": {
+    "message": "The ball moves, the goalkeeper and environment keep changing, and sensors gather new observations."
+  },
+  "更新后的场景观测与身体反馈。": {
+    "message": "Updated observations of the scene and feedback from the body."
+  },
+  "观察球是否进门；如果踢偏，就根据球的新位置重新调整。": {
+    "message": "Check whether the ball went in. If it missed, adjust using the ball’s new position."
+  },
+  "具身智能 · 信息与动作的闭环": {
+    "message": "Embodied AI · Information and action"
+  },
+  "从观察世界，到改变世界": {
+    "message": "From observing the world to changing it"
+  },
+  "点选一个环节，查看它的输入、处理与输出。": {
+    "message": "Select a stage to explore its inputs, processing, and outputs."
+  },
+  "持续循环": {
+    "message": "Continuous loop"
+  },
+  "选择闭环环节": {
+    "message": "Select a stage of the embodied AI loop"
+  },
+  "机器人内部": {
+    "message": "Inside the robot"
+  },
+  "外部环境": {
+    "message": "External world"
+  },
+  "新的观测与反馈": {
+    "message": "New observations and feedback"
+  },
+  "再次感知，修正下一次行动": {
+    "message": "Observe again. Adjust the next action."
+  },
+  "回到感知": {
+    "message": "Back to perception"
+  },
+  "下一环节": {
+    "message": "Next stage"
+  },
+  "输入": {
+    "message": "Input"
+  },
+  "处理": {
+    "message": "Processing"
+  },
+  "输出": {
+    "message": "Output"
+  },
+  "在足球场上": {
+    "message": "On the soccer field"
+  },
+  "按信息流理解系统；真实机器人中的各环节以不同频率持续运行。": {
+    "message": "A view of information flow: in a real robot, these stages run continuously at different rates."
+  },
+  "跟随完整项目逐章实践，或选择一个 Demo，在仿真和真机中验证方法。": {
+    "message": "Follow a complete project chapter by chapter, or choose a demo to test methods in simulation and on real robots."
+  },
+  "先看全局，再理解原理、动手做项目。": {
+    "message": "Start with the big picture, understand the principles, then build a project."
+  },
+  "从数据集、工具链与经典机器人学，为真机学习做好准备。": {
+    "message": "Prepare for robot learning with datasets, toolchains, and classical robotics."
+  },
+  "Datawhale 开源具身智能学习站：具身导论、理论基础与项目实战，连接机器人学习、论文、数据集和开源工具。": {
+    "message": "Datawhale’s open embodied AI course: introduction, foundations, and projects connecting robot learning with papers, datasets, and open source tools."
+  },
+  "pageMarkdown.copy": {
+    "message": "Copy as Markdown"
+  },
+  "pageMarkdown.view": {
+    "message": "View as Markdown"
+  },
+  "pageMarkdown.copied": {
+    "message": "Copied!"
+  },
+  "pageMarkdown.copying": {
+    "message": "Copying…"
+  },
+  "pageMarkdown.copyError": {
+    "message": "Automatic copying is unavailable. Select and copy the text below."
+  },
+  "pageMarkdown.readError": {
+    "message": "Unable to read the page content. Refresh the page and try again."
+  },
+  "pageMarkdown.options": {
+    "message": "Markdown options"
+  },
+  "pageMarkdown.close": {
+    "message": "Close preview"
+  },
+  "pageMarkdown.hint": {
+    "message": "Page content converted to Markdown. Use the original page link at the end to explore interactive graphics."
+  },
+  "pageMarkdown.content": {
+    "message": "Markdown content"
+  },
+  "translationNotice.label": {
+    "message": "Translation status"
+  },
+  "translationNotice.introduction": {
+    "message": "introduction"
+  },
+  "translationNotice.projects": {
+    "message": "project overview"
+  },
+  "translationNotice.roadmap": {
+    "message": "learning map"
+  },
+  "translationNotice.original": {
+    "message": "read the Chinese version"
+  },
+  "translationNotice.overview": {
+    "message": "The {readme}, {introduction}, {projects}, and {roadmap} are available in English. Most other tutorial chapters and standalone playgrounds remain in Chinese."
+  },
+  "translationNotice.fallback": {
+    "message": "This page is currently available in Chinese. Explore the English {introduction}, or {original}."
+  },
+  "MicroDuck RL｜AMD ROCm": {
+    "message": "MicroDuck RL · AMD ROCm"
+  },
+  "机械臂系列": {
+    "message": "Robot arm series"
+  },
+  "双足系列": {
+    "message": "Biped series"
+  },
+  "simulation.title": {
+    "message": "Online simulation"
+  },
+  "simulation.subtitle": {
+    "message": "Choose a robot. Take the controls or watch its learned behavior."
+  },
+  "simulation.browser": {
+    "message": "Runs in your browser"
+  },
+  "simulation.library": {
+    "message": "Model library"
+  },
+  "simulation.trained": {
+    "message": "Trained · PPO"
+  },
+  "simulation.controller": {
+    "message": "Rule-based gait"
+  },
+  "simulation.go2Brief": {
+    "message": "Quadruped · velocity tracking"
+  },
+  "simulation.quaddleBrief": {
+    "message": "Four servos · periodic gait"
+  },
+  "simulation.libraryNote": {
+    "message": "Switch between control and showcase in the same scene."
+  },
+  "simulation.mode": {
+    "message": "Run mode"
+  },
+  "simulation.manual": {
+    "message": "Free control"
+  },
+  "simulation.showcase": {
+    "message": "Policy showcase"
+  },
+  "simulation.canvas": {
+    "message": "Live robot simulation. Drag to orbit and scroll to zoom."
+  },
+  "simulation.keyboardArea": {
+    "message": "Robot keyboard controls"
+  },
+  "simulation.suspended": {
+    "message": "Auto-suspended"
+  },
+  "simulation.paused": {
+    "message": "Paused"
+  },
+  "simulation.resetCamera": {
+    "message": "Reset camera"
+  },
+  "simulation.fullscreen": {
+    "message": "Toggle fullscreen"
+  },
+  "simulation.focusHint": {
+    "message": "Click the scene for keyboard control · drag to orbit"
+  },
+  "simulation.cameraHint": {
+    "message": "Drag to orbit · scroll to zoom"
+  },
+  "simulation.loading": {
+    "message": "Preparing simulation…"
+  },
+  "simulation.error": {
+    "message": "Simulation interrupted"
+  },
+  "simulation.errorHint": {
+    "message": "Check your connection and retry in a browser with WebGL and WebAssembly support."
+  },
+  "simulation.welcome": {
+    "message": "Your turn to take control"
+  },
+  "simulation.manualDescription": {
+    "message": "Hold a direction key or an on-screen button to move. Release to stop the command."
+  },
+  "simulation.showcaseDescription": {
+    "message": "Run the selected controller automatically and watch its behavior in live physics."
+  },
+  "simulation.retry": {
+    "message": "Retry"
+  },
+  "simulation.load": {
+    "message": "Start simulation"
+  },
+  "simulation.download": {
+    "message": "The first load downloads the engine and model. No installation needed."
+  },
+  "simulation.errorDetails": {
+    "message": "Error details"
+  },
+  "simulation.resume": {
+    "message": "Resume"
+  },
+  "simulation.pause": {
+    "message": "Pause"
+  },
+  "simulation.reset": {
+    "message": "Reset"
+  },
+  "simulation.rate": {
+    "message": "Simulation speed"
+  },
+  "simulation.telemetry": {
+    "message": "Live state"
+  },
+  "simulation.time": {
+    "message": "Simulation time"
+  },
+  "simulation.velocity": {
+    "message": "Actual speed"
+  },
+  "simulation.position": {
+    "message": "Position X / Y"
+  },
+  "simulation.controls": {
+    "message": "Control panel"
+  },
+  "simulation.directionPad": {
+    "message": "Hold directional buttons to move"
+  },
+  "simulation.forward": {
+    "message": "Forward"
+  },
+  "simulation.back": {
+    "message": "Backward"
+  },
+  "simulation.left": {
+    "message": "Turn left"
+  },
+  "simulation.right": {
+    "message": "Turn right"
+  },
+  "simulation.stop": {
+    "message": "Stop movement command"
+  },
+  "simulation.strafeLeft": {
+    "message": "Strafe left"
+  },
+  "simulation.strafeRight": {
+    "message": "Strafe right"
+  },
+  "simulation.strafe": {
+    "message": "Strafe"
+  },
+  "simulation.keys": {
+    "message": "WASD / arrows to move, Q / E to strafe. Focus the scene, then Space to pause or R to reset."
+  },
+  "simulation.quaddleKeys": {
+    "message": "W forward, A / D walking turns, S stop. Arrow keys also work. This gait has no reverse or strafe."
+  },
+  "simulation.speed": {
+    "message": "Target forward speed"
+  },
+  "simulation.walkPolicy": {
+    "message": "Go2 · flat-ground walking"
+  },
+  "simulation.gaitDemo": {
+    "message": "Quaddle · periodic gait"
+  },
+  "simulation.policyInfo": {
+    "message": "Live PPO inference with a 0.6 m/s forward target. Switch to free control to steer."
+  },
+  "simulation.gaitInfo": {
+    "message": "Runs a periodic gait controller as a reference. This example does not use trained weights."
+  },
+  "simulation.follow": {
+    "message": "Follow robot"
+  },
+  "simulation.about": {
+    "message": "About this model"
+  },
+  "simulation.go2Info": {
+    "message": "Uses the repository’s Go2 PPO weights. Simplified visuals retain the original collision model; actual speed may differ from the command."
+  },
+  "simulation.quaddleInfo": {
+    "message": "Four servos drive passive linkages. Allow about 2 seconds to settle. Stop retracts the gait while physics keeps running."
+  },
+  "simulation.tutorial": {
+    "message": "Related tutorial"
+  },
+  "simulation.physicsNote": {
+    "message": "Live physics, not video playback. Hidden scenes suspend automatically; free control requires fresh input on return. Simulation time may run slower on less powerful devices."
+  },
+  "simulation.manualOnly": {
+    "message": "Manual joints"
+  },
+  "simulation.pupperBrief": {
+    "message": "Pupper v3 · learned gait"
+  },
+  "simulation.duckBrief": {
+    "message": "MicroDuck · 14 joints"
+  },
+  "simulation.pupperPolicy": {
+    "message": "Pupper v3 · PPO walking"
+  },
+  "simulation.pupperPolicyInfo": {
+    "message": "Runs the project’s 8M-step policy with a 0.4 m/s forward target."
+  },
+  "simulation.pupperInfo": {
+    "message": "Uses the project’s Pupper v3 meshes and PPO weights. Supports forward, reverse, strafe and turning. Tracking error and drift remain; releasing controls does not freeze the pose."
+  },
+  "simulation.duckInfo": {
+    "message": "Uses original MicroDuck meshes and position servos. The base is held for posing; release it to observe gravity and collisions. No walking policy is connected yet."
+  },
+  "simulation.duckDescription": {
+    "message": "Turn the head with direction keys or expand the sliders to pose all joints. Release to hold the target angle."
+  },
+  "simulation.duckKeys": {
+    "message": "W / S tilt up/down, A / D look left/right, Q / E roll the head. In the scene: Space pauses, R resets."
+  },
+  "simulation.duckNoPolicy": {
+    "message": "No trained weights connected yet; free control is available."
+  },
+  "simulation.headUp": {
+    "message": "Look up"
+  },
+  "simulation.headDown": {
+    "message": "Look down"
+  },
+  "simulation.headLeft": {
+    "message": "Look left"
+  },
+  "simulation.headRight": {
+    "message": "Look right"
+  },
+  "simulation.rollLeft": {
+    "message": "Tilt head left"
+  },
+  "simulation.rollRight": {
+    "message": "Tilt head right"
+  },
+  "simulation.headRoll": {
+    "message": "Head tilt"
+  },
+  "simulation.jointControls": {
+    "message": "Joint controls"
+  },
+  "simulation.support": {
+    "message": "Hold base (resets when enabled)"
+  },
+  "simulation.joint.left_hip_yaw": {
+    "message": "Left hip yaw"
+  },
+  "simulation.joint.left_hip_roll": {
+    "message": "Left hip roll"
+  },
+  "simulation.joint.left_hip_pitch": {
+    "message": "Left hip pitch"
+  },
+  "simulation.joint.left_knee": {
+    "message": "Left knee"
+  },
+  "simulation.joint.left_ankle": {
+    "message": "Left ankle"
+  },
+  "simulation.joint.neck_pitch": {
+    "message": "Neck pitch"
+  },
+  "simulation.joint.head_pitch": {
+    "message": "Head pitch"
+  },
+  "simulation.joint.head_yaw": {
+    "message": "Head yaw"
+  },
+  "simulation.joint.head_roll": {
+    "message": "Head roll"
+  },
+  "simulation.joint.right_hip_yaw": {
+    "message": "Right hip yaw"
+  },
+  "simulation.joint.right_hip_roll": {
+    "message": "Right hip roll"
+  },
+  "simulation.joint.right_hip_pitch": {
+    "message": "Right hip pitch"
+  },
+  "simulation.joint.right_knee": {
+    "message": "Right knee"
+  },
+  "simulation.joint.right_ankle": {
+    "message": "Right ankle"
+  }
+}
